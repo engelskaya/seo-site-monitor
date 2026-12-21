@@ -1,0 +1,39 @@
+{
+  "name": "seo-site-monitor",
+  "version": "1.0.0",
+  "description": "Checks a website on a schedule and emails an alert when something important for SEO changes.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "tsx src/cli/check.ts",
+    "check-settings": "tsx src/cli/check-settings.ts",
+    "dry-run": "tsx src/cli/dry-run.ts",
+    "heartbeat": "tsx src/cli/heartbeat.ts",
+    "send-pending": "tsx src/cli/send-pending.ts",
+    "test-email": "tsx src/cli/test-email.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "fast-xml-parser": "^5.12.1",
+    "nodemailer": "^10.6.10",
+    "undici": "^7.30.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.19.5",
+    "@types/nodemailer": "^8.0.2",
+    "eslint": "^10.17.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  }
+}
