@@ -1,0 +1,185 @@
+name: Monitor
+
+on:
+  schedule:
+    # Every 10 minutes, at :03, :13, ... :53, away from the busy start of the hour.
+    - cron: '3-53/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      send_test_email:
+        description: 'Only send a test email (no check of the site)'
+        type: boolean
+        default: false
+
+# One run at a time. A run that is already working is never cancelled;
+# a newer run waits for it, so two runs cannot write the state at once.
+concurrency:
+  group: seo-site-monitor
+  cancel-in-progress: false
+
+# No permissions by default. Each job asks for what it needs.
+permissions: {}
+
+# Only repository variables here: they are not secret. Each secret is given
+# only to the steps that need it, further down. "npm ci" gets none.
+env:
+  SITE_URL: ${{ vars.SITE_URL }}
+  # Optional repository variables. Empty means "use the default".
+  USER_AGENT: ${{ vars.USER_AGENT }}
+  REQUEST_DELAY_MS: ${{ vars.REQUEST_DELAY_MS }}
+  CONFIRM_DELAY_MS: ${{ vars.CONFIRM_DELAY_MS }}
+  H1_TEXT_CHANGE: ${{ vars.H1_TEXT_CHANGE }}
+  CONTENT_DROP_RATIO: ${{ vars.CONTENT_DROP_RATIO }}
+  IGNORE_SELECTORS: ${{ vars.IGNORE_SELECTORS }}
+  # The data branch is checked out into this folder.
+  STATE_DIR: data-branch
+
+jobs:
+  test-email:
+    name: Send test email
+    if: github.event_name == 'workflow_dispatch' && inputs.send_test_email
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Check settings
+        env:
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+          ALERT_FROM: ${{ secrets.ALERT_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
+        run: npm run --silent check-settings
+      - name: Send test email
+        env:
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+          ALERT_FROM: ${{ secrets.ALERT_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+        run: npm run --silent test-email
+
+  check:
+    name: Check the site
+    if: github.event_name != 'workflow_dispatch' || !inputs.send_test_email
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write # to save state on the data branch
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+
+      - name: Check settings
+        env:
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+          ALERT_FROM: ${{ secrets.ALERT_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
+        run: npm run --silent check-settings
+
+      - name: Get the data branch (created on the first run)
+        run: |
+          set -euo pipefail
+          git config user.name "seo-site-monitor"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          status=0
+          git ls-remote --exit-code --heads origin data >/dev/null || status=$?
+          if [ "$status" -eq 0 ]; then
+            git fetch --no-tags --depth=1 origin data
+            git worktree add -B data data-branch FETCH_HEAD
+            echo "Using the existing data branch."
+          elif [ "$status" -eq 2 ]; then
+            git worktree add --orphan -b data data-branch
+            printf '%s\n' '# Monitor data' '' 'State, event log, run log and outbox of the SEO site monitor.' 'Written by the Monitor workflow. Do not edit by hand.' > data-branch/README.md
+            echo "No data branch yet: starting with a fresh baseline."
+          else
+            echo "::error::Could not read the list of branches (git ls-remote exit code $status)."
+            exit 1
+          fi
+
+      # Needs no secret: it only reads the site and writes files.
+      - name: Detect changes
+        run: npm run --silent check -- --detect-only
+
+      # If this push fails, the job stops here and no email is sent.
+      # The next run starts from the old state and detects the change again.
+      - name: Save state and outbox
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd data-branch
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to save."
+          else
+            git commit --quiet -m "Run ${GITHUB_RUN_ID}: state, logs and outbox"
+            git -c credential.helper='!f() { echo username=x-access-token; echo "password=${GH_TOKEN}"; }; f' push origin data
+          fi
+
+      # Ends with an error, after the state is saved, when the email failed, when a
+      # recipient was rejected or when an outbox file is damaged.
+      - name: Send email
+        id: sent
+        env:
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+          ALERT_FROM: ${{ secrets.ALERT_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+        run: npm run --silent send-pending
+
+      # Also runs when sending failed, to record the failed attempt. The alert then
+      # stays in the outbox and the next run sends it.
+      - name: Save email status
+        if: always() && steps.sent.outcome != 'skipped'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd data-branch
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to save."
+          else
+            git commit --quiet -m "Run ${GITHUB_RUN_ID}: email status"
+            git -c credential.helper='!f() { echo username=x-access-token; echo "password=${GH_TOKEN}"; }; f' push origin data
+          fi
+
+      - name: Heartbeat (success)
+        if: success()
+        env:
+          HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
+        run: npm run --silent heartbeat -- success
+
+      # Also runs when the run is cancelled or reaches the job timeout. GitHub gives
+      # such steps only a short time, and none at all when a run is force-cancelled.
+      - name: Heartbeat (failure)
+        if: failure() || cancelled()
+        timeout-minutes: 1
+        env:
+          HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
+        run: npm run --silent heartbeat -- fail
