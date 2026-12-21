@@ -1,0 +1,1026 @@
+{
+  "version": 1,
+  "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+  "createdAt": "2026-12-21T15:37:04.695Z",
+  "updatedAt": "2026-12-21T15:38:23.011Z",
+  "baselineComplete": true,
+  "site": {
+    "firstSeen": "2026-12-21T15:37:04.695Z",
+    "signals": {
+      "sitemapHealth": {
+        "key": "[]",
+        "value": "[]",
+        "display": "all sitemap files readable"
+      }
+    },
+    "facts": {
+      "robots.txt": "sha256 4caeabb88e26",
+      "sitemap files": "/sitemap.xml, /sitemap-pages.xml, /sitemap-routes.xml"
+    },
+    "pending": {}
+  },
+  "pages": {
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-pages.xml",
+          "display": "listed in /sitemap-pages.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/"
+        },
+        "title": {
+          "key": "TripAsia: Buses, Trains, Ferries and Flights in Southeast Asia",
+          "value": "TripAsia: Buses, Trains, Ferries and Flights in Southeast Asia",
+          "display": "\"TripAsia: Buses, Trains, Ferries and Flights in Southeast Asia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Travel across Southeast Asia by bus, train, ferry and plane\"]",
+          "display": "\"Travel across Southeast Asia by bus, train, ferry and plane\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "225",
+          "display": "225 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"Organization\",\"WebSite\"]}",
+          "display": "Organization, WebSite"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-12-21",
+        "description": "Compare and book buses, trains, ferries and flights across Thailand, Vietnam and Cambodia."
+      },
+      "pending": {},
+      "contentBaseline": 225,
+      "lastWords": 225,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "Organization",
+        "WebSite"
+      ]
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-pages.xml",
+          "display": "listed in /sitemap-pages.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/about\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/about\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about"
+        },
+        "title": {
+          "key": "About TripAsia | TripAsia",
+          "value": "About TripAsia | TripAsia",
+          "display": "\"About TripAsia | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"About TripAsia\"]",
+          "display": "\"About TripAsia\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "91",
+          "display": "91 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"BreadcrumbList\",\"ListItem\"]}",
+          "display": "BreadcrumbList, ListItem"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-10-01",
+        "description": "TripAsia is a fictional travel company made for an SEO hiring exercise."
+      },
+      "pending": {},
+      "contentBaseline": 91,
+      "lastWords": 91,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "BreadcrumbList",
+        "ListItem"
+      ]
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-pages.xml",
+          "display": "listed in /sitemap-pages.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai"
+        },
+        "title": {
+          "key": "Chiang Mai Travel Guide: Getting There and Around | TripAsia",
+          "value": "Chiang Mai Travel Guide: Getting There and Around | TripAsia",
+          "display": "\"Chiang Mai Travel Guide: Getting There and Around | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Travel to Chiang Mai\"]",
+          "display": "\"Travel to Chiang Mai\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "140",
+          "display": "140 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"BreadcrumbList\",\"ListItem\",\"TouristDestination\"]}",
+          "display": "BreadcrumbList, ListItem, TouristDestination"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-11-15",
+        "description": "How to get to Chiang Mai by bus, train or plane, how to get around the city, and the best time to visit."
+      },
+      "pending": {},
+      "contentBaseline": 140,
+      "lastWords": 140,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "BreadcrumbList",
+        "ListItem",
+        "TouristDestination"
+      ]
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-pages.xml",
+          "display": "listed in /sitemap-pages.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi"
+        },
+        "title": {
+          "key": "Hanoi Travel Guide: Buses, Trains and Day Trips | TripAsia",
+          "value": "Hanoi Travel Guide: Buses, Trains and Day Trips | TripAsia",
+          "display": "\"Hanoi Travel Guide: Buses, Trains and Day Trips | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Travel to Hanoi\"]",
+          "display": "\"Travel to Hanoi\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "114",
+          "display": "114 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"BreadcrumbList\",\"ListItem\",\"TouristDestination\"]}",
+          "display": "BreadcrumbList, ListItem, TouristDestination"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-11-03",
+        "description": "Getting to and around Hanoi, with buses and trains to Sapa, Ha Long Bay and Ninh Binh."
+      },
+      "pending": {},
+      "contentBaseline": 114,
+      "lastWords": 114,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "BreadcrumbList",
+        "ListItem",
+        "TouristDestination"
+      ]
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-pages.xml",
+          "display": "listed in /sitemap-pages.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi"
+        },
+        "title": {
+          "key": "Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia",
+          "value": "Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia",
+          "display": "\"Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Travel to Krabi\"]",
+          "display": "\"Travel to Krabi\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "133",
+          "display": "133 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"BreadcrumbList\",\"ListItem\",\"TouristDestination\"]}",
+          "display": "BreadcrumbList, ListItem, TouristDestination"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-11-27",
+        "description": "How to reach Krabi, Ao Nang and Railay by ferry, bus or plane, and how to hop to the islands nearby."
+      },
+      "pending": {},
+      "contentBaseline": 133,
+      "lastWords": 133,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "BreadcrumbList",
+        "ListItem",
+        "TouristDestination"
+      ]
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-pages.xml",
+          "display": "listed in /sitemap-pages.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping"
+        },
+        "title": {
+          "key": "Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia",
+          "value": "Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia",
+          "display": "\"Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Island hopping in the Andaman Sea\"]",
+          "display": "\"Island hopping in the Andaman Sea\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "181",
+          "display": "181 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"Article\",\"BreadcrumbList\",\"ListItem\",\"Organization\"]}",
+          "display": "Article, BreadcrumbList, ListItem, Organization"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-10-28",
+        "description": "Plan an island-hopping trip between Phuket, Koh Phi Phi, Krabi and Koh Lanta: ferry seasons, classic routes and tips."
+      },
+      "pending": {},
+      "contentBaseline": 181,
+      "lastWords": 181,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "Article",
+        "BreadcrumbList",
+        "ListItem",
+        "Organization"
+      ]
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-pages.xml",
+          "display": "listed in /sitemap-pages.xml"
+        },
+        "status": {
+          "key": "error:404",
+          "value": "error:404",
+          "display": "404"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-11-02"
+      },
+      "pending": {}
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-routes.xml",
+          "display": "listed in /sitemap-routes.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai"
+        },
+        "title": {
+          "key": "Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia",
+          "value": "Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia",
+          "display": "\"Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Bangkok to Chiang Mai\"]",
+          "display": "\"Bangkok to Chiang Mai\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "405",
+          "display": "405 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"Answer\",\"BreadcrumbList\",\"FAQPage\",\"ListItem\",\"Question\"]}",
+          "display": "Answer, BreadcrumbList, FAQPage, ListItem, Question"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-11-21",
+        "description": "Compare buses, overnight trains and flights from Bangkok to Chiang Mai. Timetables, journey times, stations and prices in one place."
+      },
+      "pending": {},
+      "contentBaseline": 405,
+      "lastWords": 405,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Question"
+      ]
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-routes.xml",
+          "display": "listed in /sitemap-routes.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya"
+        },
+        "title": {
+          "key": "Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia",
+          "value": "Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia",
+          "display": "\"Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Bangkok to Pattaya\"]",
+          "display": "\"Bangkok to Pattaya\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "295",
+          "display": "295 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"Answer\",\"BreadcrumbList\",\"FAQPage\",\"ListItem\",\"Question\"]}",
+          "display": "Answer, BreadcrumbList, FAQPage, ListItem, Question"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-11-18",
+        "description": "Buses, minivans and private transfers from Bangkok to Pattaya, with departure times, journey times and prices."
+      },
+      "pending": {},
+      "contentBaseline": 295,
+      "lastWords": 295,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Question"
+      ]
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-routes.xml",
+          "display": "listed in /sitemap-routes.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap"
+        },
+        "title": {
+          "key": "Bangkok to Siem Reap by Bus or Flight | TripAsia",
+          "value": "Bangkok to Siem Reap by Bus or Flight | TripAsia",
+          "display": "\"Bangkok to Siem Reap by Bus or Flight | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Bangkok to Siem Reap\"]",
+          "display": "\"Bangkok to Siem Reap\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "283",
+          "display": "283 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"Answer\",\"BreadcrumbList\",\"FAQPage\",\"ListItem\",\"Question\"]}",
+          "display": "Answer, BreadcrumbList, FAQPage, ListItem, Question"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-11-09",
+        "description": "Direct buses and flights from Bangkok to Siem Reap for Angkor Wat, with border crossing tips, times and prices."
+      },
+      "pending": {},
+      "contentBaseline": 283,
+      "lastWords": 283,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Question"
+      ]
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-routes.xml",
+          "display": "listed in /sitemap-routes.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa"
+        },
+        "title": {
+          "key": "Hanoi to Sapa by Sleeper Bus, Limousine Van or Train | TripAsia",
+          "value": "Hanoi to Sapa by Sleeper Bus, Limousine Van or Train | TripAsia",
+          "display": "\"Hanoi to Sapa by Sleeper Bus, Limousine Van or Train | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Hanoi to Sapa\"]",
+          "display": "\"Hanoi to Sapa\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "292",
+          "display": "292 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"Answer\",\"BreadcrumbList\",\"FAQPage\",\"ListItem\",\"Question\"]}",
+          "display": "Answer, BreadcrumbList, FAQPage, ListItem, Question"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-11-12",
+        "description": "Sleeper buses, limousine vans and the night train from Hanoi to Sapa. Departure times, journey times and prices."
+      },
+      "pending": {},
+      "contentBaseline": 292,
+      "lastWords": 292,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Question"
+      ]
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-routes.xml",
+          "display": "listed in /sitemap-routes.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta"
+        },
+        "title": {
+          "key": "Krabi to Koh Lanta by Minivan or Speedboat | TripAsia",
+          "value": "Krabi to Koh Lanta by Minivan or Speedboat | TripAsia",
+          "display": "\"Krabi to Koh Lanta by Minivan or Speedboat | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Krabi to Koh Lanta\"]",
+          "display": "\"Krabi to Koh Lanta\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "232",
+          "display": "232 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"Answer\",\"BreadcrumbList\",\"FAQPage\",\"ListItem\",\"Question\"]}",
+          "display": "Answer, BreadcrumbList, FAQPage, ListItem, Question"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-12-20",
+        "description": "Minivans with car ferries and speedboats from Krabi and Ao Nang to Koh Lanta, with times and prices."
+      },
+      "pending": {},
+      "contentBaseline": 232,
+      "lastWords": 232,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Question"
+      ]
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi": {
+      "firstSeen": "2026-12-21T15:37:04.695Z",
+      "signals": {
+        "sitemap": {
+          "key": "listed",
+          "value": "listed:/sitemap-routes.xml",
+          "display": "listed in /sitemap-routes.xml"
+        },
+        "status": {
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+        },
+        "title": {
+          "key": "Phuket to Krabi by Ferry, Bus or Minivan | TripAsia",
+          "value": "Phuket to Krabi by Ferry, Bus or Minivan | TripAsia",
+          "display": "\"Phuket to Krabi by Ferry, Bus or Minivan | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Phuket to Krabi\"]",
+          "display": "\"Phuket to Krabi\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "321",
+          "display": "321 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"Answer\",\"BreadcrumbList\",\"FAQPage\",\"ListItem\",\"Question\"]}",
+          "display": "Answer, BreadcrumbList, FAQPage, ListItem, Question"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "11",
+          "display": "11 linking pages"
+        }
+      },
+      "facts": {
+        "lastmod": "2026-11-25",
+        "description": "Ferries, buses and minivans from Phuket to Krabi and Ao Nang. Compare times, piers and prices."
+      },
+      "pending": {},
+      "contentBaseline": 321,
+      "lastWords": 321,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta"
+      ],
+      "jsonLdKnown": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Question"
+      ]
+    }
+  }
+}
