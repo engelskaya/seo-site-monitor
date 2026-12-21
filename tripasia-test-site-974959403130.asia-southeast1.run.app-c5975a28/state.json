@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-21T17:16:54.153Z",
+  "updatedAt": "2026-12-21T18:01:04.699Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -70,8 +70,8 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
@@ -150,8 +150,8 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
@@ -230,8 +230,8 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
@@ -311,8 +311,8 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
@@ -392,8 +392,8 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
@@ -473,8 +473,8 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
@@ -514,15 +514,78 @@
           "display": "listed in /sitemap-pages.xml"
         },
         "status": {
-          "key": "error:404",
-          "value": "error:404",
-          "display": "404"
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
+        },
+        "robotsMeta": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "robotsHeader": {
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
+        },
+        "canonical": {
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains"
+        },
+        "title": {
+          "key": "Thailand Overnight Trains: Classes, Routes and Tips | TripAsia",
+          "value": "Thailand Overnight Trains: Classes, Routes and Tips | TripAsia",
+          "display": "\"Thailand Overnight Trains: Classes, Routes and Tips | TripAsia\""
+        },
+        "h1": {
+          "key": "ok",
+          "value": "[\"Thailand's overnight trains: a practical guide\"]",
+          "display": "\"Thailand's overnight trains: a practical guide\""
+        },
+        "content": {
+          "key": "ok",
+          "value": "177",
+          "display": "177 words"
+        },
+        "jsonLd": {
+          "key": "{\"invalid\":false,\"missing\":[]}",
+          "value": "{\"invalid\":0,\"types\":[\"Article\",\"BreadcrumbList\",\"ListItem\",\"Organization\"]}",
+          "display": "Article, BreadcrumbList, ListItem, Organization"
+        },
+        "inlinks": {
+          "key": "linked",
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
-        "lastmod": "2026-11-02"
+        "lastmod": "2026-11-02",
+        "description": "Which routes have sleeper trains in Thailand, how the classes differ, how to book and what to bring."
       },
-      "pending": {}
+      "pending": {},
+      "contentBaseline": 177,
+      "lastWords": 177,
+      "linksOut": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "jsonLdKnown": [
+        "Article",
+        "BreadcrumbList",
+        "ListItem",
+        "Organization"
+      ]
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai": {
       "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -574,8 +637,8 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
@@ -657,8 +720,8 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
@@ -740,8 +803,8 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
@@ -823,8 +886,8 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
@@ -906,8 +969,8 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
@@ -963,9 +1026,9 @@
           "display": "index, follow"
         },
         "canonical": {
-          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi\"]",
-          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi\"],\"tags\":1,\"inHeader\":0}",
-          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/"
         },
         "title": {
           "key": "Phuket to Krabi by Ferry, Bus or Minivan | TripAsia",
@@ -989,12 +1052,12 @@
         },
         "inlinks": {
           "key": "linked",
-          "value": "11",
-          "display": "11 linking pages"
+          "value": "12",
+          "display": "12 linking pages"
         }
       },
       "facts": {
-        "lastmod": "2026-11-25",
+        "lastmod": "2026-12-21",
         "description": "Ferries, buses and minivans from Phuket to Krabi and Ao Nang. Compare times, piers and prices."
       },
       "pending": {},

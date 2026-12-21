@@ -1,0 +1,38 @@
+{
+  "id": "20261221T175945Z",
+  "createdAt": "2026-12-21T18:01:04.699Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261221T175945Z-005",
+      "run": "20261221T175945Z",
+      "time": "2026-12-21T18:01:04.698Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "404",
+      "new": "200",
+      "summary": "/guides/thailand-overnight-trains is available again (200)"
+    },
+    {
+      "id": "20261221T175945Z-010",
+      "run": "20261221T175945Z",
+      "time": "2026-12-21T18:01:04.698Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "new": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+      "summary": "/routes/phuket-to-krabi canonical points to another URL: https://tripasia-test-site-974959403130.asia-southeast1.run.app/"
+    }
+  ]
+}
