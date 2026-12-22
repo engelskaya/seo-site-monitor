@@ -1,0 +1,24 @@
+{
+  "id": "20261222T190028Z",
+  "createdAt": "2026-12-22T19:01:51.566Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261222T190028Z-001",
+      "run": "20261222T190028Z",
+      "time": "2026-12-22T19:01:51.565Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+      "new": "(no canonical)",
+      "summary": "/destinations/chiang-mai has no canonical URL"
+    }
+  ]
+}
