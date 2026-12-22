@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-22T20:30:27.482Z",
+  "updatedAt": "2026-12-22T21:15:48.271Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -1020,19 +1020,19 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
         },
         "title": {
-          "key": "Phuket to Krabi by Ferry, Bus or Minivan | TripAsia",
-          "value": "Phuket to Krabi by Ferry, Bus or Minivan | TripAsia",
-          "display": "\"Phuket to Krabi by Ferry, Bus or Minivan | TripAsia\""
+          "key": "undefined | TripAsia",
+          "value": "undefined | TripAsia",
+          "display": "\"undefined | TripAsia\""
         },
         "h1": {
           "key": "ok",
-          "value": "[\"Phuket to Krabi\"]",
-          "display": "\"Phuket to Krabi\""
+          "value": "[\"undefined\"]",
+          "display": "\"undefined\""
         },
         "content": {
           "key": "ok",
-          "value": "313",
-          "display": "313 words"
+          "value": "311",
+          "display": "311 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -1046,12 +1046,12 @@
         }
       },
       "facts": {
-        "lastmod": "2026-11-25",
+        "lastmod": "2026-12-22",
         "description": "Ferries, buses and minivans from Phuket to Krabi and Ao Nang. Compare times, piers and prices."
       },
       "pending": {},
       "contentBaseline": 321,
-      "lastWords": 313,
+      "lastWords": 311,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",

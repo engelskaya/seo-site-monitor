@@ -1,0 +1,24 @@
+{
+  "id": "20261222T211424Z",
+  "createdAt": "2026-12-22T21:15:48.271Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261222T211424Z-001",
+      "run": "20261222T211424Z",
+      "time": "2026-12-22T21:15:48.270Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"Phuket to Krabi by Ferry, Bus or Minivan | TripAsia\"",
+      "new": "\"undefined | TripAsia\"",
+      "summary": "/routes/phuket-to-krabi title changed"
+    }
+  ]
+}
