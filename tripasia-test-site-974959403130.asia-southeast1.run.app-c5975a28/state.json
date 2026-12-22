@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-22T11:55:27.740Z",
+  "updatedAt": "2026-12-22T12:54:04.354Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -55,13 +55,13 @@
         },
         "h1": {
           "key": "ok",
-          "value": "[\"Your trip across Southeast Asia starts here\"]",
-          "display": "\"Your trip across Southeast Asia starts here\""
+          "value": "[\"Travel across Southeast Asia by bus, train, ferry and plane\"]",
+          "display": "\"Travel across Southeast Asia by bus, train, ferry and plane\""
         },
         "content": {
           "key": "ok",
-          "value": "214",
-          "display": "214 words"
+          "value": "217",
+          "display": "217 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -80,7 +80,7 @@
       },
       "pending": {},
       "contentBaseline": 225,
-      "lastWords": 214,
+      "lastWords": 217,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
