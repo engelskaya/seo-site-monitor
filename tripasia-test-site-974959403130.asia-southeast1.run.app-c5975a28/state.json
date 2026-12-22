@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-22T13:59:58.352Z",
+  "updatedAt": "2026-12-22T14:52:35.944Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -367,9 +367,9 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi"
         },
         "title": {
-          "key": "Krabi Travel Guide 2027 | TripAsia",
-          "value": "Krabi Travel Guide 2027 | TripAsia",
-          "display": "\"Krabi Travel Guide 2027 | TripAsia\""
+          "key": "Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia",
+          "value": "Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia",
+          "display": "\"Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia\""
         },
         "h1": {
           "key": "ok",
@@ -393,7 +393,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-22",
+        "lastmod": "2026-11-27",
         "description": "How to reach Krabi, Ao Nang and Railay by ferry, bus or plane, and how to hop to the islands nearby."
       },
       "pending": {},
