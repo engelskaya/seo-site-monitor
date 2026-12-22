@@ -1,8 +1,8 @@
 {
   "id": "20261222T145112Z",
   "createdAt": "2026-12-22T14:52:35.944Z",
-  "status": "pending",
-  "sentAt": null,
+  "status": "sent",
+  "sentAt": "2026-12-22T14:52:39.016Z",
   "failedAttempts": 0,
   "lastError": null,
   "items": [
