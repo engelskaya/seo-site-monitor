@@ -1,0 +1,24 @@
+{
+  "id": "20261222T235500Z",
+  "createdAt": "2026-12-22T23:56:20.288Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261222T235500Z-001",
+      "run": "20261222T235500Z",
+      "time": "2026-12-22T23:56:20.287Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+      "signal": "h1",
+      "field": "H1",
+      "old": "\"Thailand's overnight trains: a practical guide\"",
+      "new": "(no H1)",
+      "summary": "/guides/thailand-overnight-trains has no H1"
+    }
+  ]
+}
