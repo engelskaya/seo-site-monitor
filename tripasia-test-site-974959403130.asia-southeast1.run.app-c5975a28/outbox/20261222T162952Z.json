@@ -1,0 +1,38 @@
+{
+  "id": "20261222T162952Z",
+  "createdAt": "2026-12-22T16:31:18.338Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261222T162952Z-001",
+      "run": "20261222T162952Z",
+      "time": "2026-12-22T16:31:18.338Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "301 → / (200)",
+      "new": "200",
+      "summary": "/destinations/hanoi is available again (200)"
+    },
+    {
+      "id": "20261222T162952Z-002",
+      "run": "20261222T162952Z",
+      "time": "2026-12-22T16:31:18.338Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "200",
+      "new": "301 → / (200)",
+      "summary": "/routes/bangkok-to-pattaya redirects to /"
+    }
+  ]
+}
