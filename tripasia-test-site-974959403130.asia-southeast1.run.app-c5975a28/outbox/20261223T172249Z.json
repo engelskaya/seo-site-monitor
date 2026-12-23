@@ -1,0 +1,24 @@
+{
+  "id": "20261223T172249Z",
+  "createdAt": "2026-12-23T17:24:11.387Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261223T172249Z-001",
+      "run": "20261223T172249Z",
+      "time": "2026-12-23T17:24:11.386Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "(no canonical)",
+      "new": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+      "summary": "/about canonical points to the page itself again"
+    }
+  ]
+}
