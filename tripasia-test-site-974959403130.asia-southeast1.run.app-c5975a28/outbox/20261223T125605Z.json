@@ -1,0 +1,24 @@
+{
+  "id": "20261223T125605Z",
+  "createdAt": "2026-12-23T12:57:27.851Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261223T125605Z-003",
+      "run": "20261223T125605Z",
+      "time": "2026-12-23T12:57:27.850Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+      "signal": "robotsMeta",
+      "field": "Robots (meta tag)",
+      "old": "nofollow",
+      "new": "index, follow",
+      "summary": "/routes/bangkok-to-siem-reap is no longer nofollow (meta tag)"
+    }
+  ]
+}
