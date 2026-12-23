@@ -1,0 +1,24 @@
+{
+  "id": "20261223T194714Z",
+  "createdAt": "2026-12-23T19:48:33.103Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261223T194714Z-001",
+      "run": "20261223T194714Z",
+      "time": "2026-12-23T19:48:33.102Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+      "new": "(no canonical)",
+      "summary": "/guides/andaman-island-hopping has no canonical URL"
+    }
+  ]
+}

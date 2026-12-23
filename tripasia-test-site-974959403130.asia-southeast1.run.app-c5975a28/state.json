@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-23T19:00:22.635Z",
+  "updatedAt": "2026-12-23T19:48:33.103Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -442,9 +442,9 @@
           "display": "index, follow"
         },
         "canonical": {
-          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping\"]",
-          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping\"],\"tags\":1,\"inHeader\":0}",
-          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping"
+          "key": "[]",
+          "value": "{\"targets\":[],\"tags\":0,\"inHeader\":0}",
+          "display": "(no canonical)"
         },
         "title": {
           "key": "Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia",
@@ -473,7 +473,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-10-28",
+        "lastmod": "2026-12-23",
         "description": "Plan an island-hopping trip between Phuket, Koh Phi Phi, Krabi and Koh Lanta: ferry seasons, classic routes and tips."
       },
       "pending": {},
