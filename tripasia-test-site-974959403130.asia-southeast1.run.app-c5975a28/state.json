@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-23T15:37:04.431Z",
+  "updatedAt": "2026-12-23T16:30:36.547Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -282,9 +282,9 @@
           "display": "index, follow"
         },
         "canonical": {
-          "key": "[]",
-          "value": "{\"targets\":[],\"tags\":0,\"inHeader\":0}",
-          "display": "(no canonical)"
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi"
         },
         "title": {
           "key": "Hanoi Travel Guide: Buses, Trains and Day Trips | TripAsia",
@@ -313,7 +313,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-23",
+        "lastmod": "2026-11-03",
         "description": "Getting to and around Hanoi, with buses and trains to Sapa, Ha Long Bay and Ninh Binh."
       },
       "pending": {},
