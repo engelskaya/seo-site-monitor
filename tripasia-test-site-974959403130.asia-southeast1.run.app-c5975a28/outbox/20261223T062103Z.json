@@ -1,0 +1,38 @@
+{
+  "id": "20261223T062103Z",
+  "createdAt": "2026-12-23T06:22:23.162Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261223T062103Z-001",
+      "run": "20261223T062103Z",
+      "time": "2026-12-23T06:22:23.161Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+      "signal": "h1",
+      "field": "H1",
+      "old": "(no H1)",
+      "new": "\"Thailand's overnight trains: a practical guide\"",
+      "summary": "/guides/thailand-overnight-trains H1 problem fixed"
+    },
+    {
+      "id": "20261223T062103Z-003",
+      "run": "20261223T062103Z",
+      "time": "2026-12-23T06:22:23.161Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"undefined | TripAsia\"",
+      "new": "\"Phuket to Krabi by Ferry, Bus or Minivan | TripAsia\"",
+      "summary": "/routes/phuket-to-krabi title changed"
+    }
+  ]
+}

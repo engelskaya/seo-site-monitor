@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-23T05:28:38.946Z",
+  "updatedAt": "2026-12-23T06:22:23.162Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -533,14 +533,14 @@
           "display": "\"Thailand Overnight Trains: Classes, Routes and Tips | TripAsia\""
         },
         "h1": {
-          "key": "missing",
-          "value": "[]",
-          "display": "(no H1)"
+          "key": "ok",
+          "value": "[\"Thailand's overnight trains: a practical guide\"]",
+          "display": "\"Thailand's overnight trains: a practical guide\""
         },
         "content": {
           "key": "ok",
-          "value": "171",
-          "display": "171 words"
+          "value": "177",
+          "display": "177 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -554,12 +554,12 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-22",
+        "lastmod": "2026-11-02",
         "description": "Which routes have sleeper trains in Thailand, how the classes differ, how to book and what to bring."
       },
       "pending": {},
       "contentBaseline": 177,
-      "lastWords": 171,
+      "lastWords": 177,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
@@ -1020,19 +1020,19 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
         },
         "title": {
-          "key": "undefined | TripAsia",
-          "value": "undefined | TripAsia",
-          "display": "\"undefined | TripAsia\""
+          "key": "Phuket to Krabi by Ferry, Bus or Minivan | TripAsia",
+          "value": "Phuket to Krabi by Ferry, Bus or Minivan | TripAsia",
+          "display": "\"Phuket to Krabi by Ferry, Bus or Minivan | TripAsia\""
         },
         "h1": {
           "key": "ok",
-          "value": "[\"undefined\"]",
-          "display": "\"undefined\""
+          "value": "[\"Phuket to Krabi\"]",
+          "display": "\"Phuket to Krabi\""
         },
         "content": {
           "key": "ok",
-          "value": "311",
-          "display": "311 words"
+          "value": "313",
+          "display": "313 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -1046,12 +1046,12 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-22",
+        "lastmod": "2026-11-25",
         "description": "Ferries, buses and minivans from Phuket to Krabi and Ao Nang. Compare times, piers and prices."
       },
       "pending": {},
       "contentBaseline": 321,
-      "lastWords": 311,
+      "lastWords": 313,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
