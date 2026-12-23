@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-23T04:32:56.729Z",
+  "updatedAt": "2026-12-23T05:28:38.946Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -609,9 +609,9 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai"
         },
         "title": {
-          "key": "Cheap Bangkok to Chiang Mai Tickets | TripAsia",
-          "value": "Cheap Bangkok to Chiang Mai Tickets | TripAsia",
-          "display": "\"Cheap Bangkok to Chiang Mai Tickets | TripAsia\""
+          "key": "Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia",
+          "value": "Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia",
+          "display": "\"Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia\""
         },
         "h1": {
           "key": "ok",
@@ -635,7 +635,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-22",
+        "lastmod": "2026-11-21",
         "description": "Compare buses, overnight trains and flights from Bangkok to Chiang Mai. Timetables, journey times, stations and prices in one place."
       },
       "pending": {},
@@ -758,9 +758,9 @@
           "display": "200"
         },
         "robotsMeta": {
-          "key": "{}",
-          "value": "{}",
-          "display": "index, follow"
+          "key": "{\"* nofollow\":\"yes\"}",
+          "value": "{\"* nofollow\":\"yes\"}",
+          "display": "nofollow"
         },
         "robotsHeader": {
           "key": "{}",
@@ -799,7 +799,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-11-09",
+        "lastmod": "2026-12-23",
         "description": "Direct buses and flights from Bangkok to Siem Reap for Angkor Wat, with border crossing tips, times and prices."
       },
       "pending": {},
