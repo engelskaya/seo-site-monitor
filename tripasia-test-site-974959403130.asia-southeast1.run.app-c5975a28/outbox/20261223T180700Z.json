@@ -1,0 +1,24 @@
+{
+  "id": "20261223T180700Z",
+  "createdAt": "2026-12-23T18:08:22.297Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261223T180700Z-001",
+      "run": "20261223T180700Z",
+      "time": "2026-12-23T18:08:22.296Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+      "signal": "h1",
+      "field": "H1",
+      "old": "(no H1)",
+      "new": "\"Travel to Krabi\"",
+      "summary": "/destinations/krabi H1 problem fixed"
+    }
+  ]
+}
