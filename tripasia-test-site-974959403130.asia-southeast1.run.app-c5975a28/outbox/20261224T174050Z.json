@@ -1,0 +1,24 @@
+{
+  "id": "20261224T174050Z",
+  "createdAt": "2026-12-24T17:42:12.951Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261224T174050Z-001",
+      "run": "20261224T174050Z",
+      "time": "2026-12-24T17:42:12.951Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "(no canonical)",
+      "new": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+      "summary": "/guides/thailand-overnight-trains canonical points to the page itself again"
+    }
+  ]
+}
