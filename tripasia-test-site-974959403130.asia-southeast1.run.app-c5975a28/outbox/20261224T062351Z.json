@@ -1,0 +1,24 @@
+{
+  "id": "20261224T062351Z",
+  "createdAt": "2026-12-24T06:25:13.470Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261224T062351Z-001",
+      "run": "20261224T062351Z",
+      "time": "2026-12-24T06:25:13.470Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "new": "https://staging.tripasia.example/routes/phuket-to-krabi",
+      "summary": "/routes/phuket-to-krabi canonical points to another URL: https://staging.tripasia.example/routes/phuket-to-krabi"
+    }
+  ]
+}
