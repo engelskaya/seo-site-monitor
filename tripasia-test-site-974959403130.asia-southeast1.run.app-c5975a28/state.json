@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-24T02:00:04.616Z",
+  "updatedAt": "2026-12-24T02:54:02.063Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -55,13 +55,13 @@
         },
         "h1": {
           "key": "ok",
-          "value": "[\"Your trip across Southeast Asia starts here\"]",
-          "display": "\"Your trip across Southeast Asia starts here\""
+          "value": "[\"Travel across Southeast Asia by bus, train, ferry and plane\"]",
+          "display": "\"Travel across Southeast Asia by bus, train, ferry and plane\""
         },
         "content": {
           "key": "ok",
-          "value": "222",
-          "display": "222 words"
+          "value": "225",
+          "display": "225 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -80,7 +80,7 @@
       },
       "pending": {},
       "contentBaseline": 225,
-      "lastWords": 222,
+      "lastWords": 225,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
@@ -447,9 +447,9 @@
           "display": "index, follow"
         },
         "canonical": {
-          "key": "[]",
-          "value": "{\"targets\":[],\"tags\":0,\"inHeader\":0}",
-          "display": "(no canonical)"
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping"
         },
         "title": {
           "key": "Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia",
@@ -478,7 +478,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-23",
+        "lastmod": "2026-10-28",
         "description": "Plan an island-hopping trip between Phuket, Koh Phi Phi, Krabi and Koh Lanta: ferry seasons, classic routes and tips."
       },
       "pending": {},
