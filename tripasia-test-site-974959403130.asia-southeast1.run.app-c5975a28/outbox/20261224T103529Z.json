@@ -1,0 +1,24 @@
+{
+  "id": "20261224T103529Z",
+  "createdAt": "2026-12-24T10:36:51.911Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261224T103529Z-001",
+      "run": "20261224T103529Z",
+      "time": "2026-12-24T10:36:51.910Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+      "new": "http://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+      "summary": "/routes/hanoi-to-sapa canonical points to another URL: http://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa"
+    }
+  ]
+}
