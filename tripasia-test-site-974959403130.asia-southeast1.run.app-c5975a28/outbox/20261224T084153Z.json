@@ -1,0 +1,38 @@
+{
+  "id": "20261224T084153Z",
+  "createdAt": "2026-12-24T08:43:17.120Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261224T084153Z-001",
+      "run": "20261224T084153Z",
+      "time": "2026-12-24T08:43:17.119Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+      "new": "(no canonical)",
+      "summary": "/guides/thailand-overnight-trains has no canonical URL"
+    },
+    {
+      "id": "20261224T084153Z-002",
+      "run": "20261224T084153Z",
+      "time": "2026-12-24T08:43:17.119Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "404",
+      "new": "200",
+      "summary": "/routes/bangkok-to-siem-reap is available again (200)"
+    }
+  ]
+}
