@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-24T17:42:12.951Z",
+  "updatedAt": "2026-12-24T18:20:41.556Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -60,8 +60,8 @@
         },
         "content": {
           "key": "ok",
-          "value": "217",
-          "display": "217 words"
+          "value": "225",
+          "display": "225 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -80,7 +80,7 @@
       },
       "pending": {},
       "contentBaseline": 225,
-      "lastWords": 217,
+      "lastWords": 225,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
@@ -92,6 +92,7 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
       ],
       "jsonLdKnown": [
@@ -171,6 +172,7 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
       ],
       "jsonLdKnown": [
@@ -250,6 +252,7 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
       ],
       "jsonLdKnown": [
@@ -330,6 +333,7 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
       ],
       "jsonLdKnown": [
@@ -378,8 +382,8 @@
         },
         "content": {
           "key": "ok",
-          "value": "125",
-          "display": "125 words"
+          "value": "133",
+          "display": "133 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -398,7 +402,7 @@
       },
       "pending": {},
       "contentBaseline": 133,
-      "lastWords": 125,
+      "lastWords": 133,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
@@ -410,6 +414,7 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
       ],
       "jsonLdKnown": [
@@ -458,8 +463,8 @@
         },
         "content": {
           "key": "ok",
-          "value": "173",
-          "display": "173 words"
+          "value": "181",
+          "display": "181 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -478,7 +483,7 @@
       },
       "pending": {},
       "contentBaseline": 181,
-      "lastWords": 173,
+      "lastWords": 181,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
@@ -490,6 +495,7 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
       ],
       "jsonLdKnown": [
@@ -571,6 +577,7 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
       ],
       "jsonLdKnown": [
@@ -652,6 +659,7 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
       ],
       "jsonLdKnown": [
@@ -686,9 +694,9 @@
           "display": "index, follow"
         },
         "canonical": {
-          "key": "[\"http://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya\"]",
-          "value": "{\"targets\":[\"http://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya\"],\"tags\":1,\"inHeader\":0}",
-          "display": "http://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya"
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya"
         },
         "title": {
           "key": "Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia",
@@ -717,7 +725,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-24",
+        "lastmod": "2026-11-18",
         "description": "Buses, minivans and private transfers from Bangkok to Pattaya, with departure times, journey times and prices."
       },
       "pending": {},
@@ -734,6 +742,7 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
       ],
       "jsonLdKnown": [
@@ -816,6 +825,7 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
       ],
       "jsonLdKnown": [
@@ -898,6 +908,7 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
       ],
       "jsonLdKnown": [
@@ -912,14 +923,14 @@
       "firstSeen": "2026-12-21T15:37:04.695Z",
       "signals": {
         "sitemap": {
-          "key": "not listed",
-          "value": "not listed",
-          "display": "not listed"
+          "key": "listed",
+          "value": "listed:/sitemap-routes.xml",
+          "display": "listed in /sitemap-routes.xml"
         },
         "status": {
-          "key": "error:404",
-          "value": "error:404",
-          "display": "404"
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
         },
         "robotsMeta": {
           "key": "{}",
@@ -963,7 +974,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-23",
+        "lastmod": "2026-12-24",
         "description": "Minivans with car ferries and speedboats from Krabi and Ao Nang to Koh Lanta, with times and prices."
       },
       "pending": {},
@@ -1031,8 +1042,8 @@
         },
         "content": {
           "key": "ok",
-          "value": "313",
-          "display": "313 words"
+          "value": "321",
+          "display": "321 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -1051,7 +1062,7 @@
       },
       "pending": {},
       "contentBaseline": 321,
-      "lastWords": 313,
+      "lastWords": 321,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
@@ -1063,7 +1074,8 @@
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
-        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa"
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta"
       ],
       "jsonLdKnown": [
         "Answer",
