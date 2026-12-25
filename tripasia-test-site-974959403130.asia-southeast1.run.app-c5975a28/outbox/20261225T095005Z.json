@@ -1,0 +1,24 @@
+{
+  "id": "20261225T095005Z",
+  "createdAt": "2026-12-25T09:51:23.599Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261225T095005Z-001",
+      "run": "20261225T095005Z",
+      "time": "2026-12-25T09:51:23.598Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia\"",
+      "new": "\"Things to Do in Krabi | TripAsia\"",
+      "summary": "/destinations/krabi title changed"
+    }
+  ]
+}
