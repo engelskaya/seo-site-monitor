@@ -1,0 +1,24 @@
+{
+  "id": "20261225T021755Z",
+  "createdAt": "2026-12-25T02:19:14.081Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261225T021755Z-002",
+      "run": "20261225T021755Z",
+      "time": "2026-12-25T02:19:14.080Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+      "signal": "h1",
+      "field": "H1",
+      "old": "(no H1)",
+      "new": "\"Travel to Hanoi\"",
+      "summary": "/destinations/hanoi H1 problem fixed"
+    }
+  ]
+}
