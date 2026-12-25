@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-24T23:31:30.533Z",
+  "updatedAt": "2026-12-25T00:07:35.386Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -17,12 +17,7 @@
       "robots.txt": "sha256 4caeabb88e26",
       "sitemap files": "/sitemap.xml, /sitemap-pages.xml, /sitemap-routes.xml"
     },
-    "pending": {
-      "sitemapHealth": {
-        "runs": 1,
-        "alerted": false
-      }
-    }
+    "pending": {}
   },
   "pages": {
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/": {
@@ -80,15 +75,10 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-24",
+        "lastmod": "2026-12-25",
         "description": "Compare and book buses, trains, ferries and flights across Thailand, Vietnam and Cambodia."
       },
-      "pending": {
-        "status": {
-          "runs": 1,
-          "alerted": false
-        }
-      },
+      "pending": {},
       "contentBaseline": 225,
       "lastWords": 225,
       "linksOut": [
@@ -168,12 +158,7 @@
         "lastmod": "2026-10-01",
         "description": "TripAsia is a fictional travel company made for an SEO hiring exercise."
       },
-      "pending": {
-        "status": {
-          "runs": 1,
-          "alerted": false
-        }
-      },
+      "pending": {},
       "contentBaseline": 91,
       "lastWords": 91,
       "linksOut": [
@@ -253,12 +238,7 @@
         "lastmod": "2026-11-15",
         "description": "How to get to Chiang Mai by bus, train or plane, how to get around the city, and the best time to visit."
       },
-      "pending": {
-        "status": {
-          "runs": 1,
-          "alerted": false
-        }
-      },
+      "pending": {},
       "contentBaseline": 140,
       "lastWords": 140,
       "linksOut": [
@@ -472,9 +452,9 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping"
         },
         "title": {
-          "key": "Island hopping in the Andaman Sea | TripAsia",
-          "value": "Island hopping in the Andaman Sea | TripAsia",
-          "display": "\"Island hopping in the Andaman Sea | TripAsia\""
+          "key": "Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia",
+          "value": "Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia",
+          "display": "\"Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia\""
         },
         "h1": {
           "key": "ok",
@@ -498,7 +478,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-24",
+        "lastmod": "2026-10-28",
         "description": "Plan an island-hopping trip between Phuket, Koh Phi Phi, Krabi and Koh Lanta: ferry seasons, classic routes and tips."
       },
       "pending": {},
