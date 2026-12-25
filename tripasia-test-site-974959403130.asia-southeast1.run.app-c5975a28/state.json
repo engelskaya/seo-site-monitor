@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-25T05:59:58.866Z",
+  "updatedAt": "2026-12-25T07:03:31.369Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -621,14 +621,14 @@
           "display": "\"Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia\""
         },
         "h1": {
-          "key": "ok",
-          "value": "[\"Bangkok to Chiang Mai\"]",
-          "display": "\"Bangkok to Chiang Mai\""
+          "key": "missing",
+          "value": "[]",
+          "display": "(no H1)"
         },
         "content": {
           "key": "ok",
-          "value": "405",
-          "display": "405 words"
+          "value": "401",
+          "display": "401 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -642,12 +642,12 @@
         }
       },
       "facts": {
-        "lastmod": "2026-11-21",
+        "lastmod": "2026-12-25",
         "description": "Compare buses, overnight trains and flights from Bangkok to Chiang Mai. Timetables, journey times, stations and prices in one place."
       },
       "pending": {},
       "contentBaseline": 405,
-      "lastWords": 405,
+      "lastWords": 401,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
