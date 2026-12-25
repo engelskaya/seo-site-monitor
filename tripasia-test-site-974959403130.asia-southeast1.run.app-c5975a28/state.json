@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-25T13:43:47.216Z",
+  "updatedAt": "2026-12-25T14:32:47.413Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -347,9 +347,9 @@
           "display": "listed in /sitemap-pages.xml"
         },
         "status": {
-          "key": "ok:200",
-          "value": "ok:200",
-          "display": "200"
+          "key": "error:500",
+          "value": "error:500",
+          "display": "500"
         },
         "robotsMeta": {
           "key": "{}",
@@ -393,7 +393,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-25",
+        "lastmod": "2026-11-27",
         "description": "How to reach Krabi, Ao Nang and Railay by ferry, bus or plane, and how to hop to the islands nearby."
       },
       "pending": {},
