@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-25T11:58:16.439Z",
+  "updatedAt": "2026-12-25T12:50:48.346Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -213,8 +213,8 @@
         },
         "h1": {
           "key": "ok",
-          "value": "[\"Chiang Mai travel guide\"]",
-          "display": "\"Chiang Mai travel guide\""
+          "value": "[\"Travel to Chiang Mai\"]",
+          "display": "\"Travel to Chiang Mai\""
         },
         "content": {
           "key": "ok",
@@ -233,7 +233,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-25",
+        "lastmod": "2026-11-15",
         "description": "How to get to Chiang Mai by bus, train or plane, how to get around the city, and the best time to visit."
       },
       "pending": {},
