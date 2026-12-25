@@ -1,0 +1,24 @@
+{
+  "id": "20261225T134229Z",
+  "createdAt": "2026-12-25T13:43:47.216Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261225T134229Z-001",
+      "run": "20261225T134229Z",
+      "time": "2026-12-25T13:43:47.216Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+      "signal": "robotsMeta",
+      "field": "Robots (meta tag)",
+      "old": "nofollow",
+      "new": "index, follow",
+      "summary": "/about is no longer nofollow (meta tag)"
+    }
+  ]
+}
