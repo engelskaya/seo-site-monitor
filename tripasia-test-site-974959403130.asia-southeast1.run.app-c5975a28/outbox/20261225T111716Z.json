@@ -1,0 +1,52 @@
+{
+  "id": "20261225T111716Z",
+  "createdAt": "2026-12-25T11:18:38.603Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261225T111716Z-004",
+      "run": "20261225T111716Z",
+      "time": "2026-12-25T11:18:38.603Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+      "signal": "h1",
+      "field": "H1",
+      "old": "(no H1)",
+      "new": "\"Bangkok to Chiang Mai\"",
+      "summary": "/routes/bangkok-to-chiang-mai H1 problem fixed"
+    },
+    {
+      "id": "20261225T111716Z-007",
+      "run": "20261225T111716Z",
+      "time": "2026-12-25T11:18:38.603Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+      "signal": "sitemap",
+      "field": "Sitemap",
+      "old": "listed in /sitemap-routes.xml",
+      "new": "not listed",
+      "summary": "/routes/krabi-to-koh-lanta was removed from the sitemap"
+    },
+    {
+      "id": "20261225T111716Z-008",
+      "run": "20261225T111716Z",
+      "time": "2026-12-25T11:18:38.603Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "200",
+      "new": "404",
+      "summary": "/routes/krabi-to-koh-lanta returns 404"
+    }
+  ]
+}
