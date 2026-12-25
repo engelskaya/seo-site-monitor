@@ -1,0 +1,38 @@
+{
+  "id": "20261225T151934Z",
+  "createdAt": "2026-12-25T15:20:52.219Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261225T151934Z-001",
+      "run": "20261225T151934Z",
+      "time": "2026-12-25T15:20:52.219Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "500",
+      "new": "200",
+      "summary": "/destinations/krabi is available again (200)"
+    },
+    {
+      "id": "20261225T151934Z-002",
+      "run": "20261225T151934Z",
+      "time": "2026-12-25T15:20:52.219Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"Things to Do in Krabi | TripAsia\"",
+      "new": "\"Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia\"",
+      "summary": "/destinations/krabi title changed"
+    }
+  ]
+}
