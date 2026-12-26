@@ -1,0 +1,24 @@
+{
+  "id": "20261226T151339Z",
+  "createdAt": "2026-12-26T15:14:58.709Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261226T151339Z-001",
+      "run": "20261226T151339Z",
+      "time": "2026-12-26T15:14:58.708Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "200",
+      "new": "404",
+      "summary": "/destinations/chiang-mai returns 404"
+    }
+  ]
+}
