@@ -1,0 +1,24 @@
+{
+  "id": "20261226T174602Z",
+  "createdAt": "2026-12-26T17:47:21.482Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261226T174602Z-001",
+      "run": "20261226T174602Z",
+      "time": "2026-12-26T17:47:21.481Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+      "signal": "robotsHeader",
+      "field": "Robots (X-Robots-Tag header)",
+      "old": "index, follow",
+      "new": "noindex",
+      "summary": "/destinations/hanoi is now noindex (X-Robots-Tag header)"
+    }
+  ]
+}
