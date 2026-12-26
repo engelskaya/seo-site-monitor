@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-26T02:59:32.854Z",
+  "updatedAt": "2026-12-26T03:46:20.486Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -860,14 +860,14 @@
           "display": "\"Hanoi to Sapa by Sleeper Bus, Limousine Van or Train | TripAsia\""
         },
         "h1": {
-          "key": "missing",
-          "value": "[]",
-          "display": "(no H1)"
+          "key": "ok",
+          "value": "[\"Hanoi to Sapa\"]",
+          "display": "\"Hanoi to Sapa\""
         },
         "content": {
           "key": "ok",
-          "value": "289",
-          "display": "289 words"
+          "value": "292",
+          "display": "292 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -881,12 +881,12 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-25",
+        "lastmod": "2026-11-12",
         "description": "Sleeper buses, limousine vans and the night train from Hanoi to Sapa. Departure times, journey times and prices."
       },
       "pending": {},
       "contentBaseline": 297,
-      "lastWords": 289,
+      "lastWords": 292,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
