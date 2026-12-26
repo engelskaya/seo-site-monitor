@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-26T11:13:06.952Z",
+  "updatedAt": "2026-12-26T11:49:28.869Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -696,14 +696,14 @@
           "display": "\"Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia\""
         },
         "h1": {
-          "key": "missing",
-          "value": "[]",
-          "display": "(no H1)"
+          "key": "ok",
+          "value": "[\"Bangkok to Pattaya\"]",
+          "display": "\"Bangkok to Pattaya\""
         },
         "content": {
           "key": "ok",
-          "value": "292",
-          "display": "292 words"
+          "value": "295",
+          "display": "295 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -717,12 +717,12 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-26",
+        "lastmod": "2026-11-18",
         "description": "Buses, minivans and private transfers from Bangkok to Pattaya, with departure times, journey times and prices."
       },
       "pending": {},
       "contentBaseline": 295,
-      "lastWords": 292,
+      "lastWords": 295,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
