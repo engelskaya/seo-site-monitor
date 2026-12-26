@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-26T22:51:01.346Z",
+  "updatedAt": "2026-12-26T23:15:42.313Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -17,12 +17,7 @@
       "robots.txt": "sha256 4caeabb88e26",
       "sitemap files": "/sitemap.xml, /sitemap-pages.xml, /sitemap-routes.xml"
     },
-    "pending": {
-      "sitemapHealth": {
-        "runs": 1,
-        "alerted": false
-      }
-    }
+    "pending": {}
   },
   "pages": {
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/": {
@@ -83,12 +78,7 @@
         "lastmod": "2026-12-26",
         "description": "Compare and book buses, trains, ferries and flights across Thailand, Vietnam and Cambodia."
       },
-      "pending": {
-        "status": {
-          "runs": 1,
-          "alerted": false
-        }
-      },
+      "pending": {},
       "contentBaseline": 225,
       "lastWords": 214,
       "linksOut": [
@@ -167,12 +157,7 @@
         "lastmod": "2026-10-01",
         "description": "TripAsia is a fictional travel company made for an SEO hiring exercise."
       },
-      "pending": {
-        "status": {
-          "runs": 1,
-          "alerted": false
-        }
-      },
+      "pending": {},
       "contentBaseline": 92,
       "lastWords": 91,
       "linksOut": [
@@ -202,9 +187,9 @@
           "display": "listed in /sitemap-pages.xml"
         },
         "status": {
-          "key": "error:404",
-          "value": "error:404",
-          "display": "404"
+          "key": "ok:200",
+          "value": "ok:200",
+          "display": "200"
         },
         "robotsMeta": {
           "key": "{}",
@@ -251,12 +236,7 @@
         "lastmod": "2026-11-15",
         "description": "How to get to Chiang Mai by bus, train or plane, how to get around the city, and the best time to visit."
       },
-      "pending": {
-        "status": {
-          "runs": 1,
-          "alerted": false
-        }
-      },
+      "pending": {},
       "contentBaseline": 140,
       "lastWords": 140,
       "linksOut": [
@@ -336,12 +316,7 @@
         "lastmod": "2026-12-26",
         "description": "Getting to and around Hanoi, with buses and trains to Sapa, Ha Long Bay and Ninh Binh."
       },
-      "pending": {
-        "status": {
-          "runs": 1,
-          "alerted": false
-        }
-      },
+      "pending": {},
       "contentBaseline": 114,
       "lastWords": 114,
       "linksOut": [
@@ -421,12 +396,7 @@
         "lastmod": "2026-11-27",
         "description": "How to reach Krabi, Ao Nang and Railay by ferry, bus or plane, and how to hop to the islands nearby."
       },
-      "pending": {
-        "status": {
-          "runs": 1,
-          "alerted": false
-        }
-      },
+      "pending": {},
       "contentBaseline": 133,
       "lastWords": 125,
       "linksOut": [
