@@ -1,0 +1,38 @@
+{
+  "id": "20261226T220639Z",
+  "createdAt": "2026-12-26T22:08:01.269Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261226T220639Z-005",
+      "run": "20261226T220639Z",
+      "time": "2026-12-26T22:08:01.268Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+      "signal": "sitemap",
+      "field": "Sitemap",
+      "old": "listed in /sitemap-routes.xml",
+      "new": "not listed",
+      "summary": "/routes/krabi-to-koh-lanta was removed from the sitemap"
+    },
+    {
+      "id": "20261226T220639Z-006",
+      "run": "20261226T220639Z",
+      "time": "2026-12-26T22:08:01.268Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "200",
+      "new": "404",
+      "summary": "/routes/krabi-to-koh-lanta returns 404"
+    }
+  ]
+}
