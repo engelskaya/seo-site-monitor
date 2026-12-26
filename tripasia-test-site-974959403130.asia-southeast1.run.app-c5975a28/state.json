@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-26T04:31:54.917Z",
+  "updatedAt": "2026-12-26T05:17:05.162Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -534,13 +534,13 @@
         },
         "h1": {
           "key": "ok",
-          "value": "[\"Thailand's overnight trains: a practical guide\"]",
-          "display": "\"Thailand's overnight trains: a practical guide\""
+          "value": "[\"Thailand Overnight Trains: Classes, Routes and Tips\"]",
+          "display": "\"Thailand Overnight Trains: Classes, Routes and Tips\""
         },
         "content": {
           "key": "ok",
-          "value": "177",
-          "display": "177 words"
+          "value": "178",
+          "display": "178 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -554,12 +554,12 @@
         }
       },
       "facts": {
-        "lastmod": "2026-11-02",
+        "lastmod": "2026-12-26",
         "description": "Which routes have sleeper trains in Thailand, how the classes differ, how to book and what to bring."
       },
       "pending": {},
       "contentBaseline": 177,
-      "lastWords": 177,
+      "lastWords": 178,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
