@@ -1,0 +1,38 @@
+{
+  "id": "20261226T075328Z",
+  "createdAt": "2026-12-26T07:54:47.482Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261226T075328Z-001",
+      "run": "20261226T075328Z",
+      "time": "2026-12-26T07:54:47.482Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+      "signal": "h1",
+      "field": "H1",
+      "old": "\"Bangkok to Pattaya\"",
+      "new": "(no H1)",
+      "summary": "/routes/bangkok-to-pattaya has no H1"
+    },
+    {
+      "id": "20261226T075328Z-003",
+      "run": "20261226T075328Z",
+      "time": "2026-12-26T07:54:47.482Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "signal": "robotsMeta",
+      "field": "Robots (meta tag)",
+      "old": "noindex",
+      "new": "index, follow",
+      "summary": "/routes/phuket-to-krabi is no longer noindex (meta tag)"
+    }
+  ]
+}
