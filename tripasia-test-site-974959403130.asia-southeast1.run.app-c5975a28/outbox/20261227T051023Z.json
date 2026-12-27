@@ -1,0 +1,24 @@
+{
+  "id": "20261227T051023Z",
+  "createdAt": "2026-12-27T05:11:43.230Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261227T051023Z-001",
+      "run": "20261227T051023Z",
+      "time": "2026-12-27T05:11:43.230Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+      "signal": "robotsMeta",
+      "field": "Robots (meta tag)",
+      "old": "nofollow",
+      "new": "index, follow",
+      "summary": "/routes/bangkok-to-chiang-mai is no longer nofollow (meta tag)"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-27T04:18:03.639Z",
+  "updatedAt": "2026-12-27T05:11:43.230Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -594,9 +594,9 @@
           "display": "200"
         },
         "robotsMeta": {
-          "key": "{\"* nofollow\":\"yes\"}",
-          "value": "{\"* nofollow\":\"yes\"}",
-          "display": "nofollow"
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
         },
         "robotsHeader": {
           "key": "{}",
@@ -635,7 +635,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-27",
+        "lastmod": "2026-11-21",
         "description": "Compare buses, overnight trains and flights from Bangkok to Chiang Mai. Timetables, journey times, stations and prices in one place."
       },
       "pending": {},
