@@ -1,0 +1,24 @@
+{
+  "id": "20261227T124719Z",
+  "createdAt": "2026-12-27T12:48:39.050Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261227T124719Z-001",
+      "run": "20261227T124719Z",
+      "time": "2026-12-27T12:48:39.049Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+      "signal": "robotsMeta",
+      "field": "Robots (meta tag)",
+      "old": "nofollow",
+      "new": "index, follow",
+      "summary": "/guides/andaman-island-hopping is no longer nofollow (meta tag)"
+    }
+  ]
+}
