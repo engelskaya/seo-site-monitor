@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-26T23:51:48.909Z",
+  "updatedAt": "2026-12-27T00:29:14.575Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -75,7 +75,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-26",
+        "lastmod": "2026-12-27",
         "description": "Compare and book buses, trains, ferries and flights across Thailand, Vietnam and Cambodia."
       },
       "pending": {},
