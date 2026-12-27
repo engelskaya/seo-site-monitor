@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-27T23:13:38.050Z",
+  "updatedAt": "2026-12-27T23:53:45.239Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -347,9 +347,9 @@
           "display": "listed in /sitemap-pages.xml"
         },
         "status": {
-          "key": "ok:200",
-          "value": "ok:200",
-          "display": "200"
+          "key": "redirect:301>https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi-province|200",
+          "value": "redirect:301>https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi-province|200",
+          "display": "301 → /destinations/krabi-province (200)"
         },
         "robotsMeta": {
           "key": "{}",
