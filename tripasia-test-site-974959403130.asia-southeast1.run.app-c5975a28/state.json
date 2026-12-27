@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-27T07:43:32.433Z",
+  "updatedAt": "2026-12-27T08:29:44.016Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -432,9 +432,9 @@
           "display": "200"
         },
         "robotsMeta": {
-          "key": "{}",
-          "value": "{}",
-          "display": "index, follow"
+          "key": "{\"* nofollow\":\"yes\"}",
+          "value": "{\"* nofollow\":\"yes\"}",
+          "display": "nofollow"
         },
         "robotsHeader": {
           "key": "{}",
@@ -473,7 +473,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-10-28",
+        "lastmod": "2026-12-27",
         "description": "Plan an island-hopping trip between Phuket, Koh Phi Phi, Krabi and Koh Lanta: ferry seasons, classic routes and tips."
       },
       "pending": {},
