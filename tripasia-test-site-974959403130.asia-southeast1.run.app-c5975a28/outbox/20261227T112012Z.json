@@ -1,0 +1,38 @@
+{
+  "id": "20261227T112012Z",
+  "createdAt": "2026-12-27T11:21:32.986Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261227T112012Z-001",
+      "run": "20261227T112012Z",
+      "time": "2026-12-27T11:21:32.985Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "200",
+      "new": "404",
+      "summary": "/destinations/chiang-mai returns 404"
+    },
+    {
+      "id": "20261227T112012Z-002",
+      "run": "20261227T112012Z",
+      "time": "2026-12-27T11:21:32.985Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "http://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "new": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "summary": "/routes/phuket-to-krabi canonical points to the page itself again"
+    }
+  ]
+}
