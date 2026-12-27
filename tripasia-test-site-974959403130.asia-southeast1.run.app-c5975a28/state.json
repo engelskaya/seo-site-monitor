@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-27T21:56:11.581Z",
+  "updatedAt": "2026-12-27T22:37:37.236Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -44,9 +44,9 @@
           "display": "index, follow"
         },
         "canonical": {
-          "key": "[]",
-          "value": "{\"targets\":[],\"tags\":0,\"inHeader\":0}",
-          "display": "(no canonical)"
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/"
         },
         "title": {
           "key": "TripAsia: Buses, Trains, Ferries and Flights in Southeast Asia",
@@ -128,9 +128,9 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about"
         },
         "title": {
-          "key": "Who We Are | TripAsia",
-          "value": "Who We Are | TripAsia",
-          "display": "\"Who We Are | TripAsia\""
+          "key": "About TripAsia | TripAsia",
+          "value": "About TripAsia | TripAsia",
+          "display": "\"About TripAsia | TripAsia\""
         },
         "h1": {
           "key": "ok",
@@ -154,7 +154,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-27",
+        "lastmod": "2026-10-01",
         "description": "TripAsia is a fictional travel company made for an SEO hiring exercise."
       },
       "pending": {},

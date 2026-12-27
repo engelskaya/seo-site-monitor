@@ -1,0 +1,38 @@
+{
+  "id": "20261227T223618Z",
+  "createdAt": "2026-12-27T22:37:37.237Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261227T223618Z-001",
+      "run": "20261227T223618Z",
+      "time": "2026-12-27T22:37:37.236Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "(no canonical)",
+      "new": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+      "summary": "/ canonical points to the page itself again"
+    },
+    {
+      "id": "20261227T223618Z-002",
+      "run": "20261227T223618Z",
+      "time": "2026-12-27T22:37:37.236Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"Who We Are | TripAsia\"",
+      "new": "\"About TripAsia | TripAsia\"",
+      "summary": "/about title changed"
+    }
+  ]
+}
