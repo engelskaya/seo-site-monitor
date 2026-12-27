@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-27T21:14:30.326Z",
+  "updatedAt": "2026-12-27T21:56:11.581Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -773,9 +773,9 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap"
         },
         "title": {
-          "key": "Bangkok to Siem Reap by Bus or Flight | TripAsia",
-          "value": "Bangkok to Siem Reap by Bus or Flight | TripAsia",
-          "display": "\"Bangkok to Siem Reap by Bus or Flight | TripAsia\""
+          "key": "Cheap Bangkok to Siem Reap Tickets | TripAsia",
+          "value": "Cheap Bangkok to Siem Reap Tickets | TripAsia",
+          "display": "\"Cheap Bangkok to Siem Reap Tickets | TripAsia\""
         },
         "h1": {
           "key": "ok",
@@ -799,7 +799,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-11-09",
+        "lastmod": "2026-12-27",
         "description": "Direct buses and flights from Bangkok to Siem Reap for Angkor Wat, with border crossing tips, times and prices."
       },
       "pending": {},
