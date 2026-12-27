@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-27T15:33:02.982Z",
+  "updatedAt": "2026-12-27T16:10:31.581Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -128,9 +128,9 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about"
         },
         "title": {
-          "key": "About TripAsia | TripAsia",
-          "value": "About TripAsia | TripAsia",
-          "display": "\"About TripAsia | TripAsia\""
+          "key": "Who We Are | TripAsia",
+          "value": "Who We Are | TripAsia",
+          "display": "\"Who We Are | TripAsia\""
         },
         "h1": {
           "key": "ok",
@@ -154,7 +154,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-10-01",
+        "lastmod": "2026-12-27",
         "description": "TripAsia is a fictional travel company made for an SEO hiring exercise."
       },
       "pending": {},
