@@ -1,0 +1,38 @@
+{
+  "id": "20261228T170711Z",
+  "createdAt": "2026-12-28T17:08:30.587Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261228T170711Z-001",
+      "run": "20261228T170711Z",
+      "time": "2026-12-28T17:08:30.587Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+      "signal": "robotsHeader",
+      "field": "Robots (X-Robots-Tag header)",
+      "old": "noindex, nofollow",
+      "new": "index, follow",
+      "summary": "/guides/thailand-overnight-trains is no longer noindex, nofollow (X-Robots-Tag header)"
+    },
+    {
+      "id": "20261228T170711Z-002",
+      "run": "20261228T170711Z",
+      "time": "2026-12-28T17:08:30.587Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"Cheap Bangkok to Chiang Mai Tickets | TripAsia\"",
+      "new": "\"Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia\"",
+      "summary": "/routes/bangkok-to-chiang-mai title changed"
+    }
+  ]
+}

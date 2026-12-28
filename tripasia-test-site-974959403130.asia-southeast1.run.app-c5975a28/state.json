@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-28T16:13:05.373Z",
+  "updatedAt": "2026-12-28T17:08:30.587Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -524,9 +524,9 @@
           "display": "index, follow"
         },
         "robotsHeader": {
-          "key": "{\"* noindex\":\"yes\",\"* nofollow\":\"yes\"}",
-          "value": "{\"* noindex\":\"yes\",\"* nofollow\":\"yes\"}",
-          "display": "noindex, nofollow"
+          "key": "{}",
+          "value": "{}",
+          "display": "index, follow"
         },
         "canonical": {
           "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains\"]",
@@ -560,7 +560,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-28",
+        "lastmod": "2026-11-02",
         "description": "Which routes have sleeper trains in Thailand, how the classes differ, how to book and what to bring."
       },
       "pending": {},
@@ -616,9 +616,9 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai"
         },
         "title": {
-          "key": "Cheap Bangkok to Chiang Mai Tickets | TripAsia",
-          "value": "Cheap Bangkok to Chiang Mai Tickets | TripAsia",
-          "display": "\"Cheap Bangkok to Chiang Mai Tickets | TripAsia\""
+          "key": "Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia",
+          "value": "Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia",
+          "display": "\"Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia\""
         },
         "h1": {
           "key": "ok",
@@ -642,7 +642,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-28",
+        "lastmod": "2026-11-21",
         "description": "Compare buses, overnight trains and flights from Bangkok to Chiang Mai. Timetables, journey times, stations and prices in one place."
       },
       "pending": {},
