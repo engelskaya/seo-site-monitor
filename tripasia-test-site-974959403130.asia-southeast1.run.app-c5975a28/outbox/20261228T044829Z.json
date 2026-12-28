@@ -1,0 +1,24 @@
+{
+  "id": "20261228T044829Z",
+  "createdAt": "2026-12-28T04:49:49.189Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261228T044829Z-001",
+      "run": "20261228T044829Z",
+      "time": "2026-12-28T04:49:49.189Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia\"",
+      "new": "\"Cheap Bangkok to Chiang Mai Tickets | TripAsia\"",
+      "summary": "/routes/bangkok-to-chiang-mai title changed"
+    }
+  ]
+}
