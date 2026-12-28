@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-28T06:46:45.804Z",
+  "updatedAt": "2026-12-28T08:17:35.718Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -518,9 +518,9 @@
           "display": "index, follow"
         },
         "robotsHeader": {
-          "key": "{}",
-          "value": "{}",
-          "display": "index, follow"
+          "key": "{\"* noindex\":\"yes\",\"* nofollow\":\"yes\"}",
+          "value": "{\"* noindex\":\"yes\",\"* nofollow\":\"yes\"}",
+          "display": "noindex, nofollow"
         },
         "canonical": {
           "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains\"]",
@@ -554,7 +554,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-11-02",
+        "lastmod": "2026-12-28",
         "description": "Which routes have sleeper trains in Thailand, how the classes differ, how to book and what to bring."
       },
       "pending": {},
@@ -773,9 +773,9 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap"
         },
         "title": {
-          "key": "Cheap Bangkok to Siem Reap Tickets | TripAsia",
-          "value": "Cheap Bangkok to Siem Reap Tickets | TripAsia",
-          "display": "\"Cheap Bangkok to Siem Reap Tickets | TripAsia\""
+          "key": "Bangkok to Siem Reap by Bus or Flight | TripAsia",
+          "value": "Bangkok to Siem Reap by Bus or Flight | TripAsia",
+          "display": "\"Bangkok to Siem Reap by Bus or Flight | TripAsia\""
         },
         "h1": {
           "key": "ok",
@@ -799,7 +799,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-27",
+        "lastmod": "2026-11-09",
         "description": "Direct buses and flights from Bangkok to Siem Reap for Angkor Wat, with border crossing tips, times and prices."
       },
       "pending": {},

@@ -1,0 +1,38 @@
+{
+  "id": "20261228T081615Z",
+  "createdAt": "2026-12-28T08:17:35.718Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261228T081615Z-001",
+      "run": "20261228T081615Z",
+      "time": "2026-12-28T08:17:35.718Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains",
+      "signal": "robotsHeader",
+      "field": "Robots (X-Robots-Tag header)",
+      "old": "index, follow",
+      "new": "noindex, nofollow",
+      "summary": "/guides/thailand-overnight-trains is now noindex, nofollow (X-Robots-Tag header)"
+    },
+    {
+      "id": "20261228T081615Z-002",
+      "run": "20261228T081615Z",
+      "time": "2026-12-28T08:17:35.718Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"Cheap Bangkok to Siem Reap Tickets | TripAsia\"",
+      "new": "\"Bangkok to Siem Reap by Bus or Flight | TripAsia\"",
+      "summary": "/routes/bangkok-to-siem-reap title changed"
+    }
+  ]
+}
