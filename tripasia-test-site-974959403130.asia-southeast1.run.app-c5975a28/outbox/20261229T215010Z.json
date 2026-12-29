@@ -1,0 +1,24 @@
+{
+  "id": "20261229T215010Z",
+  "createdAt": "2026-12-29T21:51:29.280Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261229T215010Z-001",
+      "run": "20261229T215010Z",
+      "time": "2026-12-29T21:51:29.280Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa",
+      "signal": "robotsMeta",
+      "field": "Robots (meta tag)",
+      "old": "noindex",
+      "new": "index, follow",
+      "summary": "/routes/hanoi-to-sapa is no longer noindex (meta tag)"
+    }
+  ]
+}
