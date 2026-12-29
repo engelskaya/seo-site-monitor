@@ -1,0 +1,52 @@
+{
+  "id": "20261229T132858Z",
+  "createdAt": "2026-12-29T13:30:20.702Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261229T132858Z-003",
+      "run": "20261229T132858Z",
+      "time": "2026-12-29T13:30:20.701Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+      "signal": "robotsMeta",
+      "field": "Robots (meta tag)",
+      "old": "index, follow",
+      "new": "noindex",
+      "summary": "/destinations/hanoi is now noindex (meta tag)"
+    },
+    {
+      "id": "20261229T132858Z-006",
+      "run": "20261229T132858Z",
+      "time": "2026-12-29T13:30:20.701Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+      "signal": "sitemap",
+      "field": "Sitemap",
+      "old": "listed in /sitemap-routes.xml",
+      "new": "not listed",
+      "summary": "/routes/krabi-to-koh-lanta was removed from the sitemap"
+    },
+    {
+      "id": "20261229T132858Z-007",
+      "run": "20261229T132858Z",
+      "time": "2026-12-29T13:30:20.701Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "200",
+      "new": "404",
+      "summary": "/routes/krabi-to-koh-lanta returns 404"
+    }
+  ]
+}
