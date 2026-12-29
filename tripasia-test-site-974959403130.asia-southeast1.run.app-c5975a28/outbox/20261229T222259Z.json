@@ -1,0 +1,24 @@
+{
+  "id": "20261229T222259Z",
+  "createdAt": "2026-12-29T22:24:18.579Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261229T222259Z-001",
+      "run": "20261229T222259Z",
+      "time": "2026-12-29T22:24:18.579Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+      "signal": "h1",
+      "field": "H1",
+      "old": "(no H1)",
+      "new": "\"Bangkok to Pattaya\"",
+      "summary": "/routes/bangkok-to-pattaya H1 problem fixed"
+    }
+  ]
+}
