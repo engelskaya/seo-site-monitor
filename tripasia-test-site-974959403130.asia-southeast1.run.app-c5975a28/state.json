@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-29T09:52:08.507Z",
+  "updatedAt": "2026-12-29T10:42:28.019Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -850,9 +850,9 @@
           "display": "200"
         },
         "robotsMeta": {
-          "key": "{}",
-          "value": "{}",
-          "display": "index, follow"
+          "key": "{\"* noindex\":\"yes\"}",
+          "value": "{\"* noindex\":\"yes\"}",
+          "display": "noindex"
         },
         "robotsHeader": {
           "key": "{}",
@@ -891,7 +891,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-11-12",
+        "lastmod": "2026-12-29",
         "description": "Sleeper buses, limousine vans and the night train from Hanoi to Sapa. Departure times, journey times and prices."
       },
       "pending": {},
