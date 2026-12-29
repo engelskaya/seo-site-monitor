@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-29T17:00:13.467Z",
+  "updatedAt": "2026-12-29T17:45:22.630Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -1026,13 +1026,13 @@
         },
         "h1": {
           "key": "ok",
-          "value": "[\"Phuket to Krabi by bus, train and plane\"]",
-          "display": "\"Phuket to Krabi by bus, train and plane\""
+          "value": "[\"Phuket to Krabi\"]",
+          "display": "\"Phuket to Krabi\""
         },
         "content": {
           "key": "ok",
-          "value": "318",
-          "display": "318 words"
+          "value": "313",
+          "display": "313 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -1046,12 +1046,12 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-29",
+        "lastmod": "2026-11-25",
         "description": "Ferries, buses and minivans from Phuket to Krabi and Ao Nang. Compare times, piers and prices."
       },
       "pending": {},
       "contentBaseline": 326,
-      "lastWords": 318,
+      "lastWords": 313,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
