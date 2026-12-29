@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-29T20:17:50.962Z",
+  "updatedAt": "2026-12-29T21:06:06.572Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -128,9 +128,9 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about"
         },
         "title": {
-          "key": "About TripAsia | TripAsia",
-          "value": "About TripAsia | TripAsia",
-          "display": "\"About TripAsia | TripAsia\""
+          "key": "Who We Are | TripAsia",
+          "value": "Who We Are | TripAsia",
+          "display": "\"Who We Are | TripAsia\""
         },
         "h1": {
           "key": "ok",
@@ -154,7 +154,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-10-01",
+        "lastmod": "2026-12-29",
         "description": "TripAsia is a fictional travel company made for an SEO hiring exercise."
       },
       "pending": {},
@@ -604,9 +604,9 @@
           "display": "index, follow"
         },
         "canonical": {
-          "key": "[]",
-          "value": "{\"targets\":[],\"tags\":0,\"inHeader\":0}",
-          "display": "(no canonical)"
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai"
         },
         "title": {
           "key": "Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia",
@@ -635,7 +635,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-29",
+        "lastmod": "2026-11-21",
         "description": "Compare buses, overnight trains and flights from Bangkok to Chiang Mai. Timetables, journey times, stations and prices in one place."
       },
       "pending": {},

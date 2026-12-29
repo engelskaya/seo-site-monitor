@@ -1,0 +1,38 @@
+{
+  "id": "20261229T210446Z",
+  "createdAt": "2026-12-29T21:06:06.572Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261229T210446Z-001",
+      "run": "20261229T210446Z",
+      "time": "2026-12-29T21:06:06.571Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"About TripAsia | TripAsia\"",
+      "new": "\"Who We Are | TripAsia\"",
+      "summary": "/about title changed"
+    },
+    {
+      "id": "20261229T210446Z-002",
+      "run": "20261229T210446Z",
+      "time": "2026-12-29T21:06:06.571Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "(no canonical)",
+      "new": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai",
+      "summary": "/routes/bangkok-to-chiang-mai canonical points to the page itself again"
+    }
+  ]
+}
