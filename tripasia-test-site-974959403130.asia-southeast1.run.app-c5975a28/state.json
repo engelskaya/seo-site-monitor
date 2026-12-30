@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-30T23:20:12.424Z",
+  "updatedAt": "2026-12-30T23:56:59.281Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -209,9 +209,9 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai"
         },
         "title": {
-          "key": "How to Get to Chiang Mai | TripAsia",
-          "value": "How to Get to Chiang Mai | TripAsia",
-          "display": "\"How to Get to Chiang Mai | TripAsia\""
+          "key": "Chiang Mai Travel Guide: Getting There and Around | TripAsia",
+          "value": "Chiang Mai Travel Guide: Getting There and Around | TripAsia",
+          "display": "\"Chiang Mai Travel Guide: Getting There and Around | TripAsia\""
         },
         "h1": {
           "key": "ok",
@@ -235,7 +235,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-30",
+        "lastmod": "2026-11-15",
         "description": "How to get to Chiang Mai by bus, train or plane, how to get around the city, and the best time to visit."
       },
       "pending": {},
@@ -1021,9 +1021,9 @@
           "display": "index, follow"
         },
         "robotsHeader": {
-          "key": "{}",
-          "value": "{}",
-          "display": "index, follow"
+          "key": "{\"* noindex\":\"yes\",\"* nofollow\":\"yes\"}",
+          "value": "{\"* noindex\":\"yes\",\"* nofollow\":\"yes\"}",
+          "display": "noindex, nofollow"
         },
         "canonical": {
           "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi\"]",
@@ -1057,7 +1057,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-11-25",
+        "lastmod": "2026-12-30",
         "description": "Ferries, buses and minivans from Phuket to Krabi and Ao Nang. Compare times, piers and prices."
       },
       "pending": {},

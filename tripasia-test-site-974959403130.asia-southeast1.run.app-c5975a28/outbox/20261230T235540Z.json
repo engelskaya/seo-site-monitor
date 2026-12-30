@@ -1,0 +1,38 @@
+{
+  "id": "20261230T235540Z",
+  "createdAt": "2026-12-30T23:56:59.281Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261230T235540Z-001",
+      "run": "20261230T235540Z",
+      "time": "2026-12-30T23:56:59.280Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"How to Get to Chiang Mai | TripAsia\"",
+      "new": "\"Chiang Mai Travel Guide: Getting There and Around | TripAsia\"",
+      "summary": "/destinations/chiang-mai title changed"
+    },
+    {
+      "id": "20261230T235540Z-002",
+      "run": "20261230T235540Z",
+      "time": "2026-12-30T23:56:59.280Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "signal": "robotsHeader",
+      "field": "Robots (X-Robots-Tag header)",
+      "old": "index, follow",
+      "new": "noindex, nofollow",
+      "summary": "/routes/phuket-to-krabi is now noindex, nofollow (X-Robots-Tag header)"
+    }
+  ]
+}
