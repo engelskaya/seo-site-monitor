@@ -1,0 +1,24 @@
+{
+  "id": "20261230T115031Z",
+  "createdAt": "2026-12-30T11:51:49.265Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261230T115031Z-001",
+      "run": "20261230T115031Z",
+      "time": "2026-12-30T11:51:49.264Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"Chiang Mai Travel Guide: Getting There and Around | TripAsia\"",
+      "new": "\"How to Get to Chiang Mai | TripAsia\"",
+      "summary": "/destinations/chiang-mai title changed"
+    }
+  ]
+}
