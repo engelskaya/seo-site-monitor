@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-30T07:40:45.719Z",
+  "updatedAt": "2026-12-30T08:36:21.120Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -779,13 +779,13 @@
         },
         "h1": {
           "key": "ok",
-          "value": "[\"Cheap tickets from Bangkok to Siem Reap\"]",
-          "display": "\"Cheap tickets from Bangkok to Siem Reap\""
+          "value": "[\"Bangkok to Siem Reap\"]",
+          "display": "\"Bangkok to Siem Reap\""
         },
         "content": {
           "key": "ok",
-          "value": "286",
-          "display": "286 words"
+          "value": "283",
+          "display": "283 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -799,12 +799,12 @@
         }
       },
       "facts": {
-        "lastmod": "2026-12-30",
+        "lastmod": "2026-11-09",
         "description": "Direct buses and flights from Bangkok to Siem Reap for Angkor Wat, with border crossing tips, times and prices."
       },
       "pending": {},
       "contentBaseline": 286,
-      "lastWords": 286,
+      "lastWords": 283,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
