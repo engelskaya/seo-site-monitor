@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-30T21:16:16.394Z",
+  "updatedAt": "2026-12-30T22:03:05.258Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -104,9 +104,9 @@
       "firstSeen": "2026-12-21T15:37:04.695Z",
       "signals": {
         "sitemap": {
-          "key": "listed",
-          "value": "listed:/sitemap-pages.xml",
-          "display": "listed in /sitemap-pages.xml"
+          "key": "not listed",
+          "value": "not listed",
+          "display": "not listed"
         },
         "status": {
           "key": "ok:200",
