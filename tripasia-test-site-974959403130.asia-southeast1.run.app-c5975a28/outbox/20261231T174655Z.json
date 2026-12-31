@@ -1,0 +1,38 @@
+{
+  "id": "20261231T174655Z",
+  "createdAt": "2026-12-31T17:48:14.235Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261231T174655Z-001",
+      "run": "20261231T174655Z",
+      "time": "2026-12-31T17:48:14.234Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+      "signal": "robotsHeader",
+      "field": "Robots (X-Robots-Tag header)",
+      "old": "index, follow",
+      "new": "noindex",
+      "summary": "/destinations/hanoi is now noindex (X-Robots-Tag header)"
+    },
+    {
+      "id": "20261231T174655Z-002",
+      "run": "20261231T174655Z",
+      "time": "2026-12-31T17:48:14.234Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "https://staging.tripasia.example/routes/bangkok-to-pattaya",
+      "new": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+      "summary": "/routes/bangkok-to-pattaya canonical points to the page itself again"
+    }
+  ]
+}
