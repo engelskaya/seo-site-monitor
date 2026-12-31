@@ -1,0 +1,66 @@
+{
+  "id": "20261231T152055Z",
+  "createdAt": "2026-12-31T15:22:18.981Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261231T152055Z-002",
+      "run": "20261231T152055Z",
+      "time": "2026-12-31T15:22:18.980Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia\"",
+      "new": "\"undefined | TripAsia\"",
+      "summary": "/destinations/krabi title changed"
+    },
+    {
+      "id": "20261231T152055Z-005",
+      "run": "20261231T152055Z",
+      "time": "2026-12-31T15:22:18.980Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "301 → / (200)",
+      "new": "200",
+      "summary": "/guides/andaman-island-hopping is available again (200)"
+    },
+    {
+      "id": "20261231T152055Z-008",
+      "run": "20261231T152055Z",
+      "time": "2026-12-31T15:22:18.980Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+      "signal": "sitemap",
+      "field": "Sitemap",
+      "old": "listed in /sitemap-routes.xml",
+      "new": "not listed",
+      "summary": "/routes/krabi-to-koh-lanta was removed from the sitemap"
+    },
+    {
+      "id": "20261231T152055Z-009",
+      "run": "20261231T152055Z",
+      "time": "2026-12-31T15:22:18.980Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "200",
+      "new": "404",
+      "summary": "/routes/krabi-to-koh-lanta returns 404"
+    }
+  ]
+}
