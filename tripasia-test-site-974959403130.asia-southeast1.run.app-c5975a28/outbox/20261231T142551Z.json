@@ -1,0 +1,24 @@
+{
+  "id": "20261231T142551Z",
+  "createdAt": "2026-12-31T14:27:10.484Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261231T142551Z-001",
+      "run": "20261231T142551Z",
+      "time": "2026-12-31T14:27:10.484Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "signal": "robotsHeader",
+      "field": "Robots (X-Robots-Tag header)",
+      "old": "noindex, nofollow",
+      "new": "index, follow",
+      "summary": "/routes/phuket-to-krabi is no longer noindex, nofollow (X-Robots-Tag header)"
+    }
+  ]
+}
