@@ -1,0 +1,24 @@
+{
+  "id": "20261231T053501Z",
+  "createdAt": "2026-12-31T05:36:24.131Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20261231T053501Z-001",
+      "run": "20261231T053501Z",
+      "time": "2026-12-31T05:36:24.130Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
+      "signal": "sitemap",
+      "field": "Sitemap",
+      "old": "not listed",
+      "new": "listed in /sitemap-pages.xml",
+      "summary": "/about was added to the sitemap"
+    }
+  ]
+}
