@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2026-12-31T21:22:28.664Z",
+  "updatedAt": "2026-12-31T22:01:19.309Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -367,19 +367,19 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi"
         },
         "title": {
-          "key": "undefined | TripAsia",
-          "value": "undefined | TripAsia",
-          "display": "\"undefined | TripAsia\""
+          "key": "Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia",
+          "value": "Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia",
+          "display": "\"Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia\""
         },
         "h1": {
           "key": "ok",
-          "value": "[\"undefined\"]",
-          "display": "\"undefined\""
+          "value": "[\"Travel to Krabi\"]",
+          "display": "\"Travel to Krabi\""
         },
         "content": {
           "key": "ok",
-          "value": "123",
-          "display": "123 words"
+          "value": "125",
+          "display": "125 words"
         },
         "jsonLd": {
           "key": "{\"invalid\":false,\"missing\":[]}",
@@ -398,7 +398,7 @@
       },
       "pending": {},
       "contentBaseline": 133,
-      "lastWords": 123,
+      "lastWords": 125,
       "linksOut": [
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
         "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about",
