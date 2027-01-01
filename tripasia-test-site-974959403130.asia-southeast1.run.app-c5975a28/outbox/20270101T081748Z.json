@@ -1,0 +1,52 @@
+{
+  "id": "20270101T081748Z",
+  "createdAt": "2027-01-01T08:19:08.692Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20270101T081748Z-001",
+      "run": "20270101T081748Z",
+      "time": "2027-01-01T08:19:08.690Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "(no canonical)",
+      "new": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+      "summary": "/destinations/krabi canonical points to the page itself again"
+    },
+    {
+      "id": "20270101T081748Z-002",
+      "run": "20270101T081748Z",
+      "time": "2027-01-01T08:19:08.691Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping",
+      "signal": "robotsMeta",
+      "field": "Robots (meta tag)",
+      "old": "noindex",
+      "new": "index, follow",
+      "summary": "/guides/andaman-island-hopping is no longer noindex (meta tag)"
+    },
+    {
+      "id": "20270101T081748Z-003",
+      "run": "20270101T081748Z",
+      "time": "2027-01-01T08:19:08.691Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "301 → /destinations/krabi (200)",
+      "new": "200",
+      "summary": "/routes/phuket-to-krabi is available again (200)"
+    }
+  ]
+}
