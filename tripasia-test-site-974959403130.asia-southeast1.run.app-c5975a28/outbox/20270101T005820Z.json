@@ -1,0 +1,24 @@
+{
+  "id": "20270101T005820Z",
+  "createdAt": "2027-01-01T00:59:39.355Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20270101T005820Z-001",
+      "run": "20270101T005820Z",
+      "time": "2027-01-01T00:59:39.355Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi",
+      "new": "(no canonical)",
+      "summary": "/destinations/krabi has no canonical URL"
+    }
+  ]
+}
