@@ -1,0 +1,24 @@
+{
+  "id": "20270102T165714Z",
+  "createdAt": "2027-01-02T16:58:32.550Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20270102T165714Z-001",
+      "run": "20270102T165714Z",
+      "time": "2027-01-02T16:58:32.549Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+      "signal": "h1",
+      "field": "H1",
+      "old": "\"Travel to Chiang Mai\"",
+      "new": "(no H1)",
+      "summary": "/destinations/chiang-mai has no H1"
+    }
+  ]
+}
