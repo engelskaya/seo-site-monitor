@@ -1,0 +1,38 @@
+{
+  "id": "20270102T095940Z",
+  "createdAt": "2027-01-02T10:00:59.640Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20270102T095940Z-001",
+      "run": "20270102T095940Z",
+      "time": "2027-01-02T10:00:59.639Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "https://staging.tripasia.example/destinations/chiang-mai",
+      "new": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai",
+      "summary": "/destinations/chiang-mai canonical points to the page itself again"
+    },
+    {
+      "id": "20270102T095940Z-002",
+      "run": "20270102T095940Z",
+      "time": "2027-01-02T10:00:59.639Z",
+      "type": "change",
+      "severity": "warning",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya",
+      "signal": "title",
+      "field": "Title",
+      "old": "\"Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia\"",
+      "new": "\"Bangkok to Pattaya: Compare Buses, Trains and Flights | TripAsia\"",
+      "summary": "/routes/bangkok-to-pattaya title changed"
+    }
+  ]
+}

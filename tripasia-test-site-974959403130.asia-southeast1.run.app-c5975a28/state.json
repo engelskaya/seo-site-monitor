@@ -2,7 +2,7 @@
   "version": 1,
   "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
   "createdAt": "2026-12-21T15:37:04.695Z",
-  "updatedAt": "2027-01-02T09:19:30.716Z",
+  "updatedAt": "2027-01-02T10:00:59.640Z",
   "baselineComplete": true,
   "site": {
     "firstSeen": "2026-12-21T15:37:04.695Z",
@@ -202,9 +202,9 @@
           "display": "index, follow"
         },
         "canonical": {
-          "key": "[\"https://staging.tripasia.example/destinations/chiang-mai\"]",
-          "value": "{\"targets\":[\"https://staging.tripasia.example/destinations/chiang-mai\"],\"tags\":1,\"inHeader\":0}",
-          "display": "https://staging.tripasia.example/destinations/chiang-mai"
+          "key": "[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai\"]",
+          "value": "{\"targets\":[\"https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai\"],\"tags\":1,\"inHeader\":0}",
+          "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai"
         },
         "title": {
           "key": "Chiang Mai Travel Guide: Getting There and Around | TripAsia",
@@ -233,7 +233,7 @@
         }
       },
       "facts": {
-        "lastmod": "2027-01-02",
+        "lastmod": "2026-11-15",
         "description": "How to get to Chiang Mai by bus, train or plane, how to get around the city, and the best time to visit."
       },
       "pending": {},
@@ -691,9 +691,9 @@
           "display": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya"
         },
         "title": {
-          "key": "Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia",
-          "value": "Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia",
-          "display": "\"Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia\""
+          "key": "Bangkok to Pattaya: Compare Buses, Trains and Flights | TripAsia",
+          "value": "Bangkok to Pattaya: Compare Buses, Trains and Flights | TripAsia",
+          "display": "\"Bangkok to Pattaya: Compare Buses, Trains and Flights | TripAsia\""
         },
         "h1": {
           "key": "ok",
@@ -717,7 +717,7 @@
         }
       },
       "facts": {
-        "lastmod": "2026-11-18",
+        "lastmod": "2027-01-02",
         "description": "Buses, minivans and private transfers from Bangkok to Pattaya, with departure times, journey times and prices."
       },
       "pending": {},
