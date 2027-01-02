@@ -1,0 +1,24 @@
+{
+  "id": "20270102T200329Z",
+  "createdAt": "2027-01-02T20:05:00.222Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20270102T200329Z-001",
+      "run": "20270102T200329Z",
+      "time": "2027-01-02T20:05:00.221Z",
+      "type": "change",
+      "severity": "critical",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi",
+      "signal": "status",
+      "field": "HTTP status",
+      "old": "200",
+      "new": "500",
+      "summary": "/routes/phuket-to-krabi returns 500"
+    }
+  ]
+}
