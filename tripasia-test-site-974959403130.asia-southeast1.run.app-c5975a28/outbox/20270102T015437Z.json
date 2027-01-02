@@ -1,0 +1,24 @@
+{
+  "id": "20270102T015437Z",
+  "createdAt": "2027-01-02T01:55:55.661Z",
+  "status": "pending",
+  "sentAt": null,
+  "failedAttempts": 0,
+  "lastError": null,
+  "items": [
+    {
+      "id": "20270102T015437Z-001",
+      "run": "20270102T015437Z",
+      "time": "2027-01-02T01:55:55.660Z",
+      "type": "change",
+      "severity": "info",
+      "email": true,
+      "url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+      "signal": "canonical",
+      "field": "Canonical URL",
+      "old": "(no canonical)",
+      "new": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi",
+      "summary": "/destinations/hanoi canonical points to the page itself again"
+    }
+  ]
+}
